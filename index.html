@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>QR Ordering</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2 id="tableTitle">Menu</h2>
+
+<!-- เมนูอาหาร -->
+<div id="menu" class="menu-grid"></div>
+
+<div id="optionModal" class="modal">
+  <div class="modal-content">
+    <h3 id="modalTitle"></h3>
+    <div id="optionArea"></div>
+    <button onclick="confirmAdd()">Add to Cart</button>
+    <button onclick="closeModal()">Cancel</button>
+  </div>
+</div>
+
+<!-- ตะกร้า -->
+<div class="cart-box">
+  <h3>🛒 Cart</h3>
+  <div id="cart"></div>
+  <p class="total">Total: <span id="total">0</span> ฿</p>
+  <button class="confirm-btn" onclick="submitOrder()">Confirm Order</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+/* ===== Global ===== */
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+  color: white;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+/* ===== Menu Grid (2 per row) ===== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+/* ===== Menu Card ===== */
+.menu-card {
+  background: #1a1a1a;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  transition: 0.2s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+/* รูปอาหาร */
+.menu-card img {
+  width: 120px;        /* ขยายกว้างขึ้น */
+  height: 120px;       /* ขยายสูงขึ้น */
+  object-fit: cover;   /* ครอปแบบพอดี */
+  border-radius: 12px;
+}
+
+.menu-card h3 {
+  margin: 5px 0;
+}
+
+.price {
+  color: #0d6efd;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+/* ===== Quantity ===== */
+.quantity {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.quantity button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: #333;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.quantity button:hover {
+  background: #555;
+}
+
+/* ===== Cart ===== */
+.cart-box {
+  background: #141414;
+  padding: 18px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.6);
+}
+
+.total {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* ===== Confirm Button ===== */
+.confirm-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.confirm-btn:hover {
+  transform: scale(1.03);
+}
+
+.modal{
+  display:none;
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content{
+  background:white;
+  color:black;
+  padding:20px;
+  border-radius:12px;
+  width:280px;
+}
+
+.modal-content button{
+  margin-top:10px;
+  width:100%;
+  padding:8px;
+}
+
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:8px 0;
+  border-bottom:1px solid #333;
+}
+
+.delete-btn{
+  background:none;
+  border:none;
+  color:#ff4d4d;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.delete-btn:hover{
+  text-decoration:underline;
+}
+
+/* ===== Cart Item ===== */
+.cart-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#1c1c1c;
+  padding:12px 16px;
+  border-radius:14px;
+  margin-bottom:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.4);
+  transition:0.2s;
+}
+
+.cart-item:hover{
+  transform:translateY(-2px);
+}
+
+.cart-text{
+  font-size:14px;
+}
+
+/* ปุ่มลบ */
+.delete-btn{
+  background:#ff4d4d;
+  border:none;
+  color:white;
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:12px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.delete-btn:hover{
+  background:#e60000;
+}
+
+/* ปุ่มลบทั้งหมด */
+.clear-btn{
+  width:100%;
+  margin-top:12px;
+  padding:10px;
+  border:none;
+  border-radius:20px;
+  background:#444;
+  color:white;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.clear-btn:hover{
+  background:#666;
+}
